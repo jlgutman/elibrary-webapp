@@ -1,4 +1,4 @@
-package edu.mum.cs.cs425.demowebapps.elibrary;
+package edu.elibrary;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

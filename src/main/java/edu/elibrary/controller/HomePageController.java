@@ -1,4 +1,4 @@
-package edu.mum.cs.cs425.demowebapps.elibrary.controller;
+package edu.elibrary.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
